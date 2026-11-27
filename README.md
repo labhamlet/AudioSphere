@@ -2,6 +2,8 @@
 
 This repository contains the implementation of AudioSphere, a state-of-the-art audio processing model trained on AudioSet with naturalistic scenes. It includes the RealSELD benchmark, an extended fork of hear-eval-kit with enhanced functionality for sound localization tasks. The framework leverages PyTorch Lightning and Hydra with TensorBoard logging for comprehensive hyperparameter optimization.
 
+
+![](audiosphere_overview.gif)
 ## System Requirements
 
 This repository has been validated with:
